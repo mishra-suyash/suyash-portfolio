@@ -1,4 +1,4 @@
-import Image from "next/image";
+import HeroArt from "./HeroArt";
 import { ArrowDownToLine, ArrowUpRight, Award, GraduationCap, Mail, Trophy } from "lucide-react";
 import { achievements, certs, education, experience, profile, skills } from "@/content/profile";
 import { GithubIcon, LinkedinIcon } from "@/components/icons";
@@ -55,7 +55,7 @@ export function Hero() {
         </div>
         <div className="mx-auto w-full max-w-xs md:max-w-none">
           <div className="nb overflow-hidden">
-            <Image src={profile.photo} alt={`Portrait of ${profile.name}`} width={622} height={621} priority sizes="(min-width: 768px) 30vw, 70vw" className="block h-auto w-full" />
+            <HeroArt />
           </div>
         </div>
       </div>
