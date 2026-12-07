@@ -56,7 +56,7 @@ export const profile = {
   initials: "SM",
   title: "PhD Scholar, CSE @ IIT Madras · Systems for AI",
   location: "India",
-  siteUrl: "https://mishrasuyash.vercel.app",
+  siteUrl: "https://suyashmishra.com",
   photo: "/suyash.jpg",
   /** Path to a current CV PDF in /public. Leave null to hide every resume button. */
   resume: null as string | null,
